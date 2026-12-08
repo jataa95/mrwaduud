@@ -1,6 +1,8 @@
 # MrWaduud — Artist website
 
-Portfolio for MrWaduud, painter and muralist in Lagos. Next.js (App Router), TypeScript and plain CSS.
+Portfolio for MrWaduud, painter and muralist in Lagos.
+
+Next.js (App Router), TypeScript and plain CSS. Monochrome design: black, white and greys only; the artwork brings the colour. Buttons live in `src/components/Button.tsx` (`solid` / `line`, `sm` / `md` / `lg`).
 
 ## Editing content
 

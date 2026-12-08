@@ -1,5 +1,5 @@
 import { Nav } from "@/components/Nav";
-import { Hero, Marquee, Discerning, Works, Statements, Murals, Exhibitions, About, Commission, Footer } from "@/components/Sections";
+import { Hero, Intro, Discerning, Works, Statements, Murals, Exhibitions, About, Commission, Footer } from "@/components/Sections";
 
 export default function Home() {
   return (
@@ -7,7 +7,7 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <Marquee />
+        <Intro />
         <Discerning />
         <Works />
         <Statements />
